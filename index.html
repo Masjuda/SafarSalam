@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore beautiful destinations, discover history and plan your next journey with SafarSalam.">
+    <title>SafarSalam | Explore • Learn • Travel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="index.html" class="brand">
+            <span class="brand-icon">☪</span>
+            <span>
+                <strong>SafarSalam</strong>
+                <small>Explore • Learn • Travel</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+            <a class="active" href="index.html">Home</a>
+            <a href="pages/destinations.html">Destinations</a>
+            <a href="pages/historical-places.html">Historical Places</a>
+            <a href="pages/travel-tips.html">Travel Tips</a>
+            <a href="pages/ai-guide.html">AI Guide</a>
+            <a href="pages/about.html">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="icon-button" id="searchToggle" aria-label="Focus search">⌕</button>
+            <button class="icon-button" id="themeToggle" aria-label="Toggle theme">☾</button>
+            <a class="profile-button" href="pages/login.html" aria-label="Login">♙</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="eyebrow">YOUR JOURNEY BEGINS HERE</span>
+                <h1>Discover the World,<br>
+                    <span>One Journey at a Time.</span>
+                </h1>
+                <p>
+                    Explore breathtaking destinations, uncover fascinating
+                    histories and experience cultures with SafarSalam.
+                </p>
+
+                <form class="search-box" id="destinationSearch">
+                    <span class="search-symbol">⌕</span>
+                    <input
+                        id="searchInput"
+                        type="search"
+                        placeholder="Where do you want to explore?"
+                        aria-label="Search destinations"
+                    >
+                    <button type="submit">Explore Now <span>→</span></button>
+                </form>
+
+                <div class="hero-note">
+                    <span>✦</span> Explore new places
+                    <span>✦</span> Discover history
+                    <span>✦</span> Travel smarter
+                </div>
+            </div>
+
+            <div class="hero-caption">
+                <span>✦</span>
+                <div>
+                    <strong>Find your next adventure</strong>
+                    <small>The world is waiting for you.</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="section categories-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE YOUR INTERESTS</span>
+                    <h2>Where Will You Go Next?</h2>
+                    <p>Find the kind of experience your heart is looking for.</p>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <a class="category-card" href="pages/destinations.html?category=mountains">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=85" alt="Majestic mountain landscape">
+                    <span class="category-icon">⌁</span>
+                    <div><h3>Mountains</h3><p>Peace above the clouds</p></div>
+                </a>
+
+                <a class="category-card" href="pages/destinations.html?category=beaches">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=85" alt="Beautiful tropical beach">
+                    <span class="category-icon">≈</span>
+                    <div><h3>Beaches</h3><p>Relax beside the sea</p></div>
+                </a>
+
+                <a class="category-card" href="pages/historical-places.html">
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=700&q=85" alt="Historic Taj Mahal">
+                    <span class="category-icon">⌂</span>
+                    <div><h3>Historical Places</h3><p>Stories from the past</p></div>
+                </a>
+
+                <a class="category-card" href="pages/destinations.html?category=nature">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=85" alt="Sunlight through a green forest">
+                    <span class="category-icon">❋</span>
+                    <div><h3>Nature & Wildlife</h3><p>Reconnect with nature</p></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Popular Destinations -->
+        <section class="section popular-section" id="popularDestinations">
+            <div class="section-heading heading-row">
+                <div>
+                    <span class="eyebrow">PLACES WORTH DISCOVERING</span>
+                    <h2>Popular Destinations</h2>
+                    <p>Start exploring some unforgettable places.</p>
+                </div>
+                <a class="text-link" href="pages/destinations.html">View All Destinations →</a>
+            </div>
+
+            <div class="destination-grid">
+                <article class="destination-card" data-search="darjeeling west bengal mountains tea gardens">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=85" alt="Himalayan mountain scenery" loading="lazy">
+                        <span class="destination-tag">Mountain Escape</span>
+                    </div>
+                    <div class="destination-info">
+                        <span class="location">⌖ West Bengal, India</span>
+                        <h3>Darjeeling</h3>
+                        <p>Tea gardens, mountain views and the charm of the Himalayas.</p>
+                        <a href="pages/destination-details.html?place=darjeeling">Explore Destination <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="destination-card" data-search="agra uttar pradesh taj mahal history monument">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=85" alt="The Taj Mahal in Agra" loading="lazy">
+                        <span class="destination-tag">Heritage</span>
+                    </div>
+                    <div class="destination-info">
+                        <span class="location">⌖ Agra, India</span>
+                        <h3>Taj Mahal</h3>
+                        <p>Discover the architecture and history of this iconic monument.</p>
+                        <a href="pages/historical-details.html?place=taj-mahal">Explore Destination <span>→</span></a>
+                    </div>
+                </article>
+
+                <article class="destination-card" data-search="kerala alleppey backwaters nature greenery">
+                    <div class="destination-image">
+                        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=85" alt="Lush green Kerala landscape" loading="lazy">
+                        <span class="destination-tag">Nature Retreat</span>
+                    </div>
+                    <div class="destination-info">
+                        <span class="location">⌖ Kerala, India</span>
+                        <h3>Kerala</h3>
+                        <p>Discover peaceful backwaters, greenery and vibrant local culture.</p>
+                        <a href="pages/destination-details.html?place=kerala">Explore Destination <span>→</span></a>
+                    </div>
+                </article>
+            </div>
+
+            <p id="noResults" class="no-results" hidden>No matching destinations found. Try another search.</p>
+        </section>
+
+        <!-- AI Guide Banner -->
+        <section class="ai-banner">
+            <div class="ai-banner-content">
+                <span class="eyebrow">YOUR PERSONAL TRAVEL COMPANION</span>
+                <h2>Planning a Trip? Let AI Help.</h2>
+                <p>Ask questions, explore destinations and get travel inspiration with the SafarSalam AI Guide.</p>
+                <a href="pages/ai-guide.html" class="primary-button">Meet Your AI Guide →</a>
+            </div>
+            <div class="ai-decoration" aria-hidden="true">✦</div>
+        </section>
+
+        <!-- Why SafarSalam -->
+        <section class="section features-section">
+            <div class="section-heading centered">
+                <span class="eyebrow">MORE THAN JUST TRAVEL</span>
+                <h2>Explore. Learn. Experience.</h2>
+                <p>Everything you need to make your journey more meaningful.</p>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <span class="feature-icon">⌖</span>
+                    <h3>Explore Destinations</h3>
+                    <p>Discover beautiful places and find inspiration for your next trip.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon">⌂</span>
+                    <h3>Discover History</h3>
+                    <p>Learn the stories, heritage and culture behind famous places.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon">♬</span>
+                    <h3>AI Travel Guide</h3>
+                    <p>Get interactive travel assistance through our planned AI features.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon">◉</span>
+                    <h3>Voice Assistance</h3>
+                    <p>Explore hands-free using supported voice commands.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-icon">☪</span>
+                    <span><strong>SafarSalam</strong><small>Explore • Learn • Travel</small></span>
+                </a>
+                <p>Your companion for discovering destinations, history and cultures around the world.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="pages/destinations.html">Destinations</a>
+                <a href="pages/historical-places.html">Historical Places</a>
+                <a href="pages/travel-tips.html">Travel Tips</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>SafarSalam</h3>
+                <a href="pages/ai-guide.html">AI Travel Guide</a>
+                <a href="pages/about.html">About Us</a>
+                <a href="pages/contact.html">Contact Us</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="currentYear"></span> SafarSalam. All rights reserved.</p>
+            <p>Made for curious travellers. Explore • Learn • Travel.</p>
+        </div>
+    </footer>
+
+
+    <!-- Connects the JavaScript file to this webpage -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
